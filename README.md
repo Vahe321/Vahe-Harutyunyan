@@ -1,1 +1,0 @@
-# Vahe-Harutyunyan
